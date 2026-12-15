@@ -113,6 +113,28 @@ main>header{border-color:#cbdcf1;border-radius:20px;background:#fff;box-shadow:0
 .mino-install{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding:12px 14px;background:linear-gradient(110deg,#fff,#edf6ff);border:1px solid #c6ddf9;border-radius:18px;box-shadow:0 3px 12px #173c6d0e;text-align:left;min-width:0}
 .mino-install[hidden]{display:none!important}.mino-install-icon{display:block;width:52px;height:52px;flex:0 0 52px;border-radius:13px;background:#1249c7;object-fit:cover}.mino-install-copy{flex:1;min-width:0;line-height:1.35}.mino-install-copy strong{display:block;font-size:16px;color:#14254c}.mino-install-copy small{display:block;font-size:13px;color:#415578;margin-top:3px}.mino-install button,.mino-install-dialog .mino-install-primary{background:#1249c7;border-color:#1249c7;color:white;box-shadow:0 3px 0 #0c328f;border-radius:12px;padding:9px 14px;font-size:15px;white-space:nowrap;min-height:44px}.mino-home-ui .home-grid>.mh-badges:last-child{grid-column:1/-1;min-height:82px;flex-direction:row;align-items:center}.mino-install-dialog{width:min(440px,calc(100% - 24px));max-height:calc(100dvh - 32px);overflow:auto;border:1px solid #c6ddf9;border-radius:22px;padding:20px;color:#14254c;background:white;box-shadow:0 16px 60px #0c255855;line-height:1.5;font-size:15px}.mino-install-dialog::backdrop{background:#13274899}.mino-install-dialog h2{margin:0 0 10px;font-size:23px}.mino-install-dialog p{margin:10px 0}.mino-install-dialog .mino-install-note{padding:12px;background:#fff6de;border:1px solid #efd78c;border-radius:12px;font-size:14px}.mino-install-dialog .mino-install-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:15px}.mino-install-dialog button{font-size:15px}.mino-install-dialog [hidden]{display:none!important}
 @media(max-width:380px){.mino-install{gap:8px;padding:10px}.mino-install-icon{width:42px;height:42px;flex-basis:42px;border-radius:11px}.mino-install-copy strong{font-size:14px}.mino-install-copy small{font-size:12px}.mino-install button{padding:8px 11px;font-size:14px}}
+
+/* iPhone installation guide: scoped to the dialog only. */
+.mino-install-dialog[data-platform="ios"]{padding:16px;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);width:min(440px,calc(100% - 20px));font-size:14px;line-height:1.42}
+.mino-install-dialog[data-platform="ios"] h2{font-size:22px;margin:0 0 5px;color:#123f9e}
+.mino-install-dialog .mino-ios-intro{display:flex;align-items:center;gap:10px;margin:0 0 10px;padding:10px;border-radius:13px;background:#eaf3ff;color:#173e83;font-size:13px}
+.mino-install-dialog .mino-ios-intro p{margin:0;flex:1}
+.mino-install-dialog .mino-ios-copy{display:block;flex:none;min-height:44px;padding:7px 9px;border:1px solid #a8c7f9;border-radius:10px;background:#fff;color:#1249c7;font-size:12px;white-space:nowrap;box-shadow:0 2px 0 #c4d7f6}
+.mino-install-dialog .mino-ios-copy-status{font-size:12px;color:#205b43;margin:4px 0 8px;overflow-wrap:anywhere}
+.mino-install-dialog .mino-ios-steps{margin:0;padding:0;list-style:none;display:grid;gap:7px}
+.mino-install-dialog .mino-ios-steps li{display:grid;grid-template-columns:26px 42px minmax(0,1fr);align-items:center;gap:8px;padding:9px 8px;border:1px solid #d6e5fb;border-radius:13px;background:#f7faff;text-align:left}
+.mino-install-dialog .mino-ios-num{width:24px;height:24px;display:grid;place-items:center;border-radius:50%;font-weight:900;color:white;background:#1249c7;font-size:13px}
+.mino-install-dialog .mino-ios-icon{width:40px;height:40px;padding:8px;border-radius:11px;background:white;border:1px solid #d5e4fa;color:#1560ce;display:grid;place-items:center}
+.mino-install-dialog .mino-ios-icon svg{width:24px;height:24px;display:block}
+.mino-install-dialog .mino-ios-step-copy strong{display:block;font-size:15px;line-height:1.25;color:#14254c}
+.mino-install-dialog .mino-ios-step-copy small{display:block;font-size:12px;color:#425979;line-height:1.35;margin-top:3px}
+.mino-install-dialog[data-platform="ios"] .mino-install-note{margin-top:10px;padding:10px;font-size:12px;line-height:1.4;background:#fffaed;border-color:#ebd89f}
+.mino-install-dialog .mino-ios-backup summary{font-weight:800;color:#634a0e;cursor:pointer;margin-top:5px}
+.mino-install-dialog .mino-ios-backup p{margin:6px 0 0}
+.mino-install-dialog[data-platform="ios"] .mino-install-optional{margin:9px 0 0;color:#415578;font-size:12px;text-align:center}
+.mino-install-dialog[data-platform="ios"] .mino-install-actions{margin-top:10px}
+.mino-install-dialog[data-platform="ios"] .mino-install-close{width:100%;min-height:44px;background:#1249c7;color:#fff;border:1px solid #1249c7;box-shadow:0 3px 0 #0c328f;border-radius:11px;padding:9px;font-size:15px}
+@media(max-width:350px){.mino-install-dialog[data-platform="ios"]{padding:12px}.mino-install-dialog .mino-ios-steps li{grid-template-columns:22px 35px minmax(0,1fr);gap:6px;padding:8px 6px}.mino-install-dialog .mino-ios-icon{width:34px;height:34px;padding:5px}.mino-install-dialog .mino-ios-intro{gap:6px;padding:8px}.mino-install-dialog .mino-ios-copy{font-size:11px;padding:7px}.mino-install-dialog .mino-ios-step-copy strong{font-size:14px}}
 </style></head><body><main><div class="mino-school">MEHMET TARMAN İLKOKULU<div>1-F SINIFI</div></div><header><div class="brand"><span class="mark">🤖</span><div>Zekâ Keşif Kulübü<small>1. SINIF · MİNO İLE KEŞFET</small></div></div><button disabled data-v23-disabled id="mute" aria-label="Sesi kapat" onclick="toggleMute()">🔊 Ses açık</button></header><div id="app"><section class="card" style="text-align:center" aria-live="polite"><div style="font-size:46px">🤖</div><h1>Haydi keşfedelim!</h1><p id="mino-load-info">Mino hazırlanıyor…</p><button id="mino-load-retry" class="primary" hidden>Yeniden dene</button><noscript>Mino için JavaScript açık olmalıdır.</noscript></section></div><p id="msg" role="status"></p><footer><div id="teacher-credit" style="
 text-align:center;margin:24px 0 16px;
 color:#526685;line-height:1.6;">
@@ -135,13 +157,38 @@ Eğitim tasarımı ve proje geliştirme
  const isIOS=()=>/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
  const android=()=>/Android/i.test(navigator.userAgent);
  const dialog=document.createElement('dialog');dialog.className='mino-install-dialog';dialog.setAttribute('aria-labelledby','mino-install-title');
- dialog.innerHTML='<h2 id="mino-install-title">MİNO’yu yükle</h2><p id="mino-install-guide"></p><p>Yüklemek zorunlu değil. Aynı internet adresinden kullanmaya devam edebilirsin.</p><div class="mino-install-note"><strong>Veliler için:</strong> Daha önce soru çözdüyseniz, kurulumdan önce Günün görevi → Günlük ilerleme yedeği → Günlük yedek indir seçeneğiyle kayıtları saklayın. Özellikle iPhone’da site ve uygulama kayıtları ayrı olabilir. Gerekirse uygulamada yedeği yükleyin; konu ilerlemesinin yedeği ayrıdır. Kayıtlar iki ayrı tarayıcı veya uygulama arasında otomatik eşitlenmeyebilir.</div><div class="mino-install-actions"><button class="mino-install-primary" type="button" hidden>Yüklemeye devam et</button><button type="button" class="mino-install-close">Kapat</button></div>';
+ dialog.innerHTML='<h2 id="mino-install-title">MİNO’yu yükle</h2><div id="mino-install-guide"></div><p class="mino-install-optional">Yüklemek zorunlu değil. Aynı internet adresinden kullanmaya devam edebilirsin.</p><div class="mino-install-note"><strong>Veliler için:</strong> Daha önce soru çözdüyseniz, kurulumdan önce Günün görevi → Günlük ilerleme yedeği → Günlük yedek indir seçeneğiyle kayıtları saklayın. Özellikle iPhone’da site ve uygulama kayıtları ayrı olabilir. Gerekirse uygulamada yedeği yükleyin; konu ilerlemesinin yedeği ayrıdır. Kayıtlar iki ayrı tarayıcı veya uygulama arasında otomatik eşitlenmeyebilir.</div><div class="mino-install-actions"><button class="mino-install-primary" type="button" hidden>Yüklemeye devam et</button><button type="button" class="mino-install-close">Kapat</button></div>';
  document.body.append(dialog);
  const guide=dialog.querySelector('#mino-install-guide'),confirm=dialog.querySelector('.mino-install-primary'),close=dialog.querySelector('.mino-install-close');
  function dismiss(){if(typeof dialog.close==='function')dialog.close();else dialog.removeAttribute('open');}
  close.addEventListener('click',dismiss);
  function guidance(){confirm.hidden=!pending;confirm.disabled=busy;
-  guide.textContent=pending?'Kurulum onayı açılacak. İstersen yüklemeyi iptal edip siteyi kullanmaya devam edebilirsin.':isIOS()?'Safari’de Paylaş düğmesine dokun, Ana Ekrana Ekle’yi seç, ardından Ekle’ye dokun. “Web Uygulaması Olarak Aç” seçeneği varsa açık bırak.':android()?'Chrome veya desteklenen tarayıcıda sağ üstteki ⋮ menüsünü aç. Uygulamayı yükle veya Ana ekrana ekle seçeneğine dokun. Bu seçenek yoksa bağlantıyı Chrome’da açmayı dene.':'Tarayıcının adres çubuğundaki yükleme simgesini veya menüdeki Uygulamayı yükle seçeneğini kullan. Telefonunda da aynı siteden yükleyebilirsin.';
+  const ios=!pending&&isIOS();
+  const note=dialog.querySelector('.mino-install-note');
+  const optional=dialog.querySelector('.mino-install-optional');
+  if(!note.dataset.original)note.dataset.original=note.innerHTML;
+  if(!optional.dataset.original)optional.dataset.original=optional.textContent;
+  if(ios){
+   dialog.dataset.platform='ios';
+   guide.innerHTML="<div class=\"mino-ios-intro\"><p><strong>Safari’de açın.</strong><br>WhatsApp içindeyseniz adresi kopyalayıp Safari’ye yapıştırın.</p><button type=\"button\" class=\"mino-ios-copy\">Adresi kopyala</button></div><div class=\"mino-ios-copy-status\" role=\"status\" hidden></div><ol class=\"mino-ios-steps\"><li><span class=\"mino-ios-num\" aria-hidden=\"true\">1</span><span class=\"mino-ios-icon\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 15V3m-4 4 4-4 4 4M7 10H5a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2h-2\"/></svg></span><span class=\"mino-ios-step-copy\"><strong>Paylaş’a dokunun</strong><small>Gerekirse Safari menüsünden Paylaş’ı seçin.</small></span></li><li><span class=\"mino-ios-num\" aria-hidden=\"true\">2</span><span class=\"mino-ios-icon\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"4\"/><path d=\"M12 7v10M7 12h10\"/></svg></span><span class=\"mino-ios-step-copy\"><strong>Ana Ekrana Ekle</strong><small>Listede aşağı kaydırıp bu seçeneği bulun.</small></span></li><li><span class=\"mino-ios-num\" aria-hidden=\"true\">3</span><span class=\"mino-ios-icon\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"3\" width=\"16\" height=\"18\" rx=\"4\"/><path d=\"m8 12 3 3 5-6\"/></svg></span><span class=\"mino-ios-step-copy\"><strong>Ekle’ye dokunun</strong><small>Varsa “Web Uygulaması Olarak Aç” açık kalsın.</small></span></li></ol>";
+   note.innerHTML="<strong>Veliler için:</strong> Daha önce soru çözdüyseniz kurulumdan önce yedek alın. Safari ve uygulama kayıtları ayrı olabilir.<details class=\"mino-ios-backup\"><summary>Yedek nasıl alınır?</summary><p>Günün görevi → Günlük ilerleme yedeği → Günlük yedek indir. Gerekirse uygulamada günlük yedeği yükleyin. Konu ilerlemesinin yedeği ayrıdır; kayıtlar otomatik eşitlenmeyebilir.</p></details>";
+   optional.textContent='Yüklemek isteğe bağlıdır. Siteyi kullanmaya devam edebilirsiniz.';
+   guide.querySelector('.mino-ios-copy').addEventListener('click',async()=>{
+    const status=guide.querySelector('.mino-ios-copy-status');
+    const url='https://mehmettarman-1f.github.io/';
+    try{
+     if(!navigator.clipboard||typeof navigator.clipboard.writeText!=='function')throw new Error('Clipboard unavailable');
+     await navigator.clipboard.writeText(url);
+     status.textContent='Adres kopyalandı. Safari’ye yapıştırın.';
+    }catch(e){status.textContent='Bu adresi Safari’ye yazın veya kopyalayın: '+url;}
+    status.hidden=false;
+   });
+   return;
+  }
+  delete dialog.dataset.platform;
+  note.innerHTML=note.dataset.original;
+  optional.textContent=optional.dataset.original;
+  const p=document.createElement('p');p.textContent=pending?'Kurulum onayı açılacak. İstersen yüklemeyi iptal edip siteyi kullanmaya devam edebilirsin.':isIOS()?'Safari’de Paylaş düğmesine dokun, Ana Ekrana Ekle’yi seç, ardından Ekle’ye dokun. “Web Uygulaması Olarak Aç” seçeneği varsa açık bırak.':android()?'Chrome veya desteklenen tarayıcıda sağ üstteki ⋮ menüsünü aç. Uygulamayı yükle veya Ana ekrana ekle seçeneğine dokun. Bu seçenek yoksa bağlantıyı Chrome’da açmayı dene.':'Tarayıcının adres çubuğundaki yükleme simgesini veya menüdeki Uygulamayı yükle seçeneğini kullan. Telefonunda da aynı siteden yükleyebilirsin.';guide.replaceChildren(p);
  }
  function openHelp(){guidance();if(typeof dialog.showModal==='function'){if(!dialog.open)dialog.showModal();}else dialog.setAttribute('open','');}
  confirm.addEventListener('click',async()=>{if(!pending||busy)return;busy=true;confirm.disabled=true;const event=pending;pending=null;try{await event.prompt();const choice=await event.userChoice;if(choice&&choice.outcome==='accepted'){dismiss();}else guidance();}catch(e){guidance();}finally{busy=false;confirm.disabled=false;}});
